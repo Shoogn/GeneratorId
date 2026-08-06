@@ -1,0 +1,12 @@
+C:\Users\User\Desktop\GeneratorId\src\core\bin\Debug\net9.0\GeneratorId.Core.deps.json
+C:\Users\User\Desktop\GeneratorId\src\core\bin\Debug\net9.0\GeneratorId.Core.dll
+C:\Users\User\Desktop\GeneratorId\src\core\bin\Debug\net9.0\GeneratorId.Core.pdb
+C:\Users\User\Desktop\GeneratorId\src\core\obj\Debug\net9.0\GeneratorId.Core.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\GeneratorId\src\core\obj\Debug\net9.0\GeneratorId.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\GeneratorId\src\core\obj\Debug\net9.0\GeneratorId.Core.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\GeneratorId\src\core\obj\Debug\net9.0\GeneratorId.Core.AssemblyInfo.cs
+C:\Users\User\Desktop\GeneratorId\src\core\obj\Debug\net9.0\GeneratorId.Core.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\GeneratorId\src\core\obj\Debug\net9.0\GeneratorId.Core.dll
+C:\Users\User\Desktop\GeneratorId\src\core\obj\Debug\net9.0\refint\GeneratorId.Core.dll
+C:\Users\User\Desktop\GeneratorId\src\core\obj\Debug\net9.0\GeneratorId.Core.pdb
+C:\Users\User\Desktop\GeneratorId\src\core\obj\Debug\net9.0\ref\GeneratorId.Core.dll

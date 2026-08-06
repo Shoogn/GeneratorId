@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{263DACF4-A563-4FC3-B6A2-1E731714FDD8}|src\\core\\GeneratorId.Core.csproj|c:\\users\\user\\onedrive\\desktop\\generatorid\\src\\core\\snowflakeidgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263DACF4-A563-4FC3-B6A2-1E731714FDD8}|src\\core\\GeneratorId.Core.csproj|solutionrelative:src\\core\\snowflakeidgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263DACF4-A563-4FC3-B6A2-1E731714FDD8}|src\\core\\GeneratorId.Core.csproj|c:\\users\\user\\onedrive\\desktop\\generatorid\\src\\core\\snowflakeidserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263DACF4-A563-4FC3-B6A2-1E731714FDD8}|src\\core\\GeneratorId.Core.csproj|solutionrelative:src\\core\\snowflakeidserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263DACF4-A563-4FC3-B6A2-1E731714FDD8}|src\\core\\GeneratorId.Core.csproj|c:\\users\\user\\onedrive\\desktop\\generatorid\\src\\core\\isnowflakeidgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263DACF4-A563-4FC3-B6A2-1E731714FDD8}|src\\core\\GeneratorId.Core.csproj|solutionrelative:src\\core\\isnowflakeidgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263DACF4-A563-4FC3-B6A2-1E731714FDD8}|src\\core\\GeneratorId.Core.csproj|c:\\users\\user\\onedrive\\desktop\\generatorid\\src\\core\\generatoridoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263DACF4-A563-4FC3-B6A2-1E731714FDD8}|src\\core\\GeneratorId.Core.csproj|solutionrelative:src\\core\\generatoridoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263DACF4-A563-4FC3-B6A2-1E731714FDD8}|src\\core\\GeneratorId.Core.csproj|c:\\users\\user\\onedrive\\desktop\\generatorid\\src\\core\\generatedidresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263DACF4-A563-4FC3-B6A2-1E731714FDD8}|src\\core\\GeneratorId.Core.csproj|solutionrelative:src\\core\\generatedidresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A111ADF8-0F59-40A9-85C8-D353A8EE89F4}|tests\\GeneratorId.Tests.csproj|c:\\users\\user\\onedrive\\desktop\\generatorid\\tests\\generatoridunittest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A111ADF8-0F59-40A9-85C8-D353A8EE89F4}|tests\\GeneratorId.Tests.csproj|solutionrelative:tests\\generatoridunittest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A111ADF8-0F59-40A9-85C8-D353A8EE89F4}|tests\\GeneratorId.Tests.csproj|c:\\users\\user\\onedrive\\desktop\\generatorid\\tests\\generatorid.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A111ADF8-0F59-40A9-85C8-D353A8EE89F4}|tests\\GeneratorId.Tests.csproj|solutionrelative:tests\\generatorid.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263DACF4-A563-4FC3-B6A2-1E731714FDD8}|src\\core\\GeneratorId.Core.csproj|c:\\users\\user\\onedrive\\desktop\\generatorid\\src\\core\\generatorid.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{263DACF4-A563-4FC3-B6A2-1E731714FDD8}|src\\core\\GeneratorId.Core.csproj|solutionrelative:src\\core\\generatorid.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SnowflakeIdServiceExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\src\\core\\SnowflakeIdServiceExtensions.cs",
+              "RelativeDocumentMoniker": "src\\core\\SnowflakeIdServiceExtensions.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\src\\core\\SnowflakeIdServiceExtensions.cs",
+              "RelativeToolTip": "src\\core\\SnowflakeIdServiceExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T18:10:14.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ISnowflakeIdGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\src\\core\\ISnowflakeIdGenerator.cs",
+              "RelativeDocumentMoniker": "src\\core\\ISnowflakeIdGenerator.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\src\\core\\ISnowflakeIdGenerator.cs",
+              "RelativeToolTip": "src\\core\\ISnowflakeIdGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T18:10:07.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GeneratorIdOptions.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\src\\core\\GeneratorIdOptions.cs",
+              "RelativeDocumentMoniker": "src\\core\\GeneratorIdOptions.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\src\\core\\GeneratorIdOptions.cs",
+              "RelativeToolTip": "src\\core\\GeneratorIdOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T18:09:53.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GeneratedIdResult.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\src\\core\\GeneratedIdResult.cs",
+              "RelativeDocumentMoniker": "src\\core\\GeneratedIdResult.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\src\\core\\GeneratedIdResult.cs",
+              "RelativeToolTip": "src\\core\\GeneratedIdResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T18:09:41.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SnowflakeIdGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\src\\core\\SnowflakeIdGenerator.cs",
+              "RelativeDocumentMoniker": "src\\core\\SnowflakeIdGenerator.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\src\\core\\SnowflakeIdGenerator.cs",
+              "RelativeToolTip": "src\\core\\SnowflakeIdGenerator.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T18:09:35.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GeneratorIdUnitTest.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\tests\\GeneratorIdUnitTest.cs",
+              "RelativeDocumentMoniker": "tests\\GeneratorIdUnitTest.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\tests\\GeneratorIdUnitTest.cs",
+              "RelativeToolTip": "tests\\GeneratorIdUnitTest.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAQwGwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T18:09:36.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GeneratorId.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\src\\core\\GeneratorId.Core.csproj",
+              "RelativeDocumentMoniker": "src\\core\\GeneratorId.Core.csproj",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\src\\core\\GeneratorId.Core.csproj",
+              "RelativeToolTip": "src\\core\\GeneratorId.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-07T18:09:36.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GeneratorId.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\tests\\GeneratorId.Tests.csproj",
+              "RelativeDocumentMoniker": "tests\\GeneratorId.Tests.csproj",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\GeneratorId\\tests\\GeneratorId.Tests.csproj",
+              "RelativeToolTip": "tests\\GeneratorId.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-07T18:09:36.104Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
